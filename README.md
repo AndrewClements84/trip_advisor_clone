@@ -1,6 +1,14 @@
 # Travel Advisor
 
-Explore a destination by map, find restaurants, stays and attractions, check the current weather, and save a shortlist on this device. London, Paris, Rome and Amsterdam include city picks that work when live place search is unavailable. The project uses React, TypeScript, Vite, Tailwind CSS and Leaflet.
+Travel Advisor is a map-based travel explorer built with React 19, TypeScript, Vite, Tailwind CSS and Leaflet. Search for a destination, browse nearby restaurants, stays and sights, check the weather, and save a shortlist on your device.
+
+[**Open the live app**](https://andrewmorgandev-travel-advisor.netlify.app/)
+
+![Travel Advisor showing the London map, destination search and nearby places](docs/travel-advisor-preview.jpg)
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+London, Paris, Rome and Amsterdam have starter recommendations available when live place search is unavailable.
 
 ## Run locally
 
@@ -16,7 +24,7 @@ npm run preview
 
 ## Deploy to Netlify
 
-The existing Netlify project can accept a ZIP of the contents of `dist/` on its **Deploys** page. To enable continuous deployment, link the GitHub repository from that project’s **Project configuration → Developer settings → Continuous deployment**. Netlify uses `netlify.toml` for the build command and output directory. The build includes `_headers` for the site's content security policy and other browser controls. No API keys or environment variables are required.
+The existing Netlify project can accept a ZIP of the contents of `dist/` on its **Deploys** page. To enable continuous deployment, link the GitHub repository from the [Netlify project dashboard](https://app.netlify.com/projects/andrewmorgandev-travel-advisor/overview) under **Project configuration → Developer settings → Continuous deployment**. Netlify uses `netlify.toml` for the build command and output directory. The build includes `_headers` for the site's content security policy and other browser controls. No API keys or environment variables are required.
 
 ## Data and credentials
 

@@ -1,70 +1,35 @@
-# Getting Started with Create React App
+# Travel Advisor
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Explore a destination by map, find restaurants, stays and attractions, check the current weather, and save a shortlist on this device. London, Paris, Rome and Amsterdam include city picks that work when live place search is unavailable. The project uses React, TypeScript, Vite, Tailwind CSS and Leaflet.
 
-## Available Scripts
+## Run locally
 
-In the project directory, you can run:
+Use Node.js 24 and npm.
 
-### `npm start`
+```sh
+npm ci
+npm run dev
+npm test
+npm run build
+npm run preview
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Deploy to Netlify
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The existing Netlify project can accept a ZIP of the contents of `dist/` on its **Deploys** page. To enable continuous deployment, link the GitHub repository from that project’s **Project configuration → Developer settings → Continuous deployment**. Netlify uses `netlify.toml` for the build command and output directory. The build includes `_headers` for the site's content security policy and other browser controls. No API keys or environment variables are required.
 
-### `npm test`
+## Data and credentials
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- The map uses [OpenStreetMap](https://www.openstreetmap.org/copyright) tiles. A live places search returns a sample of restaurants, hotels and museums from OpenStreetMap within about 1.6 km of the map centre. City picks and live results have no ratings or reviews.
+- Destination and place searches use [Photon](https://github.com/komoot/photon). Current conditions use [Open-Meteo](https://open-meteo.com/). These public instances have usage limits. The Open-Meteo free endpoint is for noncommercial use.
+- The browser requests location only after **Use my location** is selected. The approximate location is used for map, places and weather requests. Saved places stay in local browser storage.
+- Review usage and retire legacy Google Maps and RapidAPI credentials after migrating any other applications that still use them. [Google Maps credential guidance](https://developers.google.com/maps/api-security-best-practices)
 
-### `npm run build`
+The London banner in `src/london-hero.jpg` is an AI-generated illustration of Westminster at blue hour, created with the built-in OpenAI image generation tool.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+<details>
+<summary>London banner generation prompt</summary>
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Photorealistic editorial travel photography for a London city guide website hero. A wide landscape view of Westminster and the Elizabeth Tower at blue hour from across the Thames, photographed from a plausible position on the opposite bank, river, bridge and illuminated Gothic architecture on the right half. Blue sky into warm peach twilight, elegant dark navy shadows and amber windows, natural reflections and a subtle classic film look. The left third is primarily quiet darker sky and river for legible white hero text added by the application. Clean high-quality photography, no lettering or graphic elements, no watermark. Wide landscape framing intended for a 3.4:1 panoramic crop with landmark kept close to the vertical centre.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+</details>
